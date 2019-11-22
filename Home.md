@@ -1,3 +1,0 @@
-Roberto Valderrama Lopez
-
-Tomas
