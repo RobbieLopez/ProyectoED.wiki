@@ -30,6 +30,18 @@ El usuario puede eliminar en cualquier momento productos que haya ingresado a la
 Si el usuario selecciona esta opción el sistema desplegará un mensaje donde se le indica la cuantos productos diferentes compro, la cantidad de productos totales y el precio final a pagar.
 
 ## Justificación
+Para el desarrollo del software se descartaron usar las siguientes estructuras:
+
+* Colas: Como sabemos las colas tienen la principal característica que el primer dato que entra es el primero que sale. Esto podría funcionar para un check List pero no para nuestro proyecto.
+* Pilas: El comportamiento de esta estructura no nos es útil para resolver la problemática, no vimos viable usarla porque no tiene ningún uso real en nuestro carrito de compras. 
+* Árbol AVL: Usar un árbol auto balanceado como lo es un  Árbol AVL no tenia ningún uso real en nuestro proyecto.
+* Árbol B: Nuestro equipo comprendió que sirve para almacenar cantidades de datos muy grandes, pero no logramos programarlo, aunque conocemos sus principales funciones que son inserción, búsqueda, eliminación y balanceo. Aún así es una estructura empleada cuando el número de datos para almacenar son muy grandes.
+
+Las estructuras que si se tomaron en consideración pero no fueron usadas son:
+* Tabla Hash: Se pensó en un principio para permitirle al usuario un inicio de sesión pero no se logró realizar una función hash adecuada, para el proyecto solo era como un extra, no era vital para el funcionamiento del software por lo que fue descartado.
+* Pila de Listas: Fue pensado para que un administrador agregará productos, pero no se logró conectar con la función principal que era un carrito de compras,  consideramos que respecto a la problemática era un modulo extra por lo que fue descartado.
+* Árbol Binario de Búsqueda: Esta estructura fue la más considerada ya que si permitía al usuario
+
+Finalmente la estructura que propuesta y seleccionada para resolver la problemática del programa fue "Lista de Listas"
 
 
-Alcances y limitantes
