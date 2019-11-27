@@ -40,7 +40,7 @@ Para el desarrollo del software se descartaron usar las siguientes estructuras:
 Las estructuras que si se tomaron en consideración pero no fueron usadas son:
 * Tabla Hash: Se pensó en un principio para permitirle al usuario un inicio de sesión pero no se logró realizar una función hash adecuada, para el proyecto solo era como un extra, no era vital para el funcionamiento del software por lo que fue descartado.
 * Pila de Listas: Fue pensado para que un administrador agregará productos, pero no se logró conectar con la función principal que era un carrito de compras,  consideramos que respecto a la problemática era un modulo extra por lo que fue descartado.
-* Árbol Binario de Búsqueda: Esta estructura fue la más considerada ya que si permitía al usuario
+* Árbol Binario de Búsqueda: Esta estructura fue la más considerada ya que si permitía al usuario, pero fue descartado ya si el usuario ingresa los datos en orden decreciente o creciente se formaría una lista.
 
 Finalmente la estructura que fue propuesta y seleccionada para resolver la problemática del programa fue "Lista de Listas"
 
