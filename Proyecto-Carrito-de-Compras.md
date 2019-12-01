@@ -44,4 +44,6 @@ Las estructuras que si se tomaron en consideración pero no fueron usadas son:
 
 Finalmente la estructura que fue propuesta y seleccionada para resolver la problemática del programa fue "Lista de Listas"
 
+La lista se listas como su nombre indica es una lista que se compone de listas. Consideramos que está estructura era la más conveniente ya que necesitábamos ingresar a los datos de un producto de forma ordenada y que estos datos fueran colocados de forma ordenada en otra lista, logrando que se pareciera a un carrito se compras. También gracias a está estructura se nos facilito poder realizar la función "Total". 
+
 
